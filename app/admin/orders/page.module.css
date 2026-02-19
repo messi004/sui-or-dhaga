@@ -1,0 +1,285 @@
+.page {
+    padding: 0;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #2C2C2C;
+    margin-bottom: 4px;
+}
+
+.header p {
+    color: #8A7A6A;
+    color: #8A7A6A;
+    font-size: 0.9rem;
+}
+
+.tabs {
+    display: flex;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.tab {
+    background: none;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    color: #8A7A6A;
+    background: #f5e8d0;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+.tab:hover {
+    background: #e0d0b8;
+    color: #5A4A3A;
+}
+
+.activeTab {
+    background: #8B1A1A;
+    color: white;
+}
+
+.activeTab:hover {
+    background: #6B1414;
+    color: white;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* Order List */
+.orderList {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #EDE5D8;
+    overflow: hidden;
+    max-height: calc(100vh - 180px);
+    overflow-y: auto;
+}
+
+.empty {
+    text-align: center;
+    padding: 48px 24px;
+    color: #8A7A6A;
+}
+
+.empty span {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.orderCard {
+    padding: 16px 20px;
+    border-bottom: 1px solid #f5e8d0;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.orderCard:hover {
+    background: #fdf9f4;
+}
+
+.orderSelected {
+    background: rgba(139, 26, 26, 0.04) !important;
+    border-left: 3px solid #8B1A1A;
+}
+
+.orderTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 4px;
+}
+
+.orderTop strong {
+    font-size: 0.9rem;
+    color: #2C2C2C;
+}
+
+.orderDesign {
+    font-size: 0.82rem;
+    color: #5A4A3A;
+    margin-bottom: 8px;
+}
+
+.orderMeta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.75rem;
+    color: #8A7A6A;
+}
+
+.badge {
+    padding: 2px 8px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: capitalize;
+}
+
+.badge_pending {
+    background: rgba(201, 168, 76, 0.15);
+    color: #A8893A;
+}
+
+.badge_confirmed {
+    background: rgba(26, 107, 58, 0.12);
+    color: #1a6b3a;
+}
+
+.badge_in-progress {
+    background: rgba(74, 55, 40, 0.12);
+    color: #4A3728;
+}
+
+.badge_completed {
+    background: rgba(139, 26, 26, 0.1);
+    color: #8B1A1A;
+}
+
+/* Order Detail */
+.orderDetail {
+    background: white;
+    border-radius: 16px;
+    border: 1px solid #EDE5D8;
+    padding: 28px;
+    min-height: 400px;
+}
+
+.noSelection {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 300px;
+    color: #8A7A6A;
+    gap: 12px;
+}
+
+.noSelection span {
+    font-size: 2rem;
+}
+
+.detailHeader {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.detailHeader h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    color: #2C2C2C;
+}
+
+.statusBtns {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.statusBtn {
+    padding: 5px 12px;
+    border-radius: 20px;
+    border: 1px solid #EDE5D8;
+    background: white;
+    color: #8A7A6A;
+    font-size: 0.75rem;
+    cursor: pointer;
+    text-transform: capitalize;
+    transition: all 0.2s;
+}
+
+.statusBtn:hover {
+    border-color: #8B1A1A;
+    color: #8B1A1A;
+}
+
+.statusBtnActive {
+    background: #8B1A1A !important;
+    color: white !important;
+    border-color: #8B1A1A !important;
+}
+
+.detailGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.detailItem label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #8A7A6A;
+    margin-bottom: 4px;
+}
+
+.detailItem span {
+    font-size: 0.9rem;
+    color: #2C2C2C;
+}
+
+.detailFull {
+    background: #f8f4ef;
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.detailFull label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #8A7A6A;
+    margin-bottom: 8px;
+}
+
+.detailFull p {
+    font-size: 0.9rem;
+    color: #2C2C2C;
+    line-height: 1.6;
+}
+
+.replyBtns {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 1024px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .orderList {
+        max-height: 300px;
+    }
+}

@@ -1,0 +1,244 @@
+.footer {
+    background: linear-gradient(180deg, #1a0505 0%, #2C0A0A 100%);
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* Top bar */
+.topBar {
+    padding: 48px 0 32px;
+    border-bottom: 1px solid rgba(201, 168, 76, 0.15);
+}
+
+.topBar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logoIcon {
+    font-size: 2rem;
+    color: #C9A84C;
+    line-height: 1;
+}
+
+.logoMain {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: white;
+    line-height: 1.1;
+}
+
+.logoSub {
+    display: block;
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(201, 168, 76, 0.7);
+}
+
+.tagline {
+    font-style: italic;
+    color: rgba(255, 255, 255, 0.5);
+    font-size: 0.9rem;
+}
+
+/* Main grid */
+.main {
+    padding: 48px 0;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+}
+
+.col h4 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    color: white;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.col h4::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 32px;
+    height: 2px;
+    background: linear-gradient(90deg, #C9A84C, #8B1A1A);
+    border-radius: 2px;
+}
+
+.col ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.col ul li a {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 0.875rem;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.col ul li a:hover {
+    color: #C9A84C;
+    transform: translateX(4px);
+}
+
+/* Contact list */
+.contactList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contactList li span {
+    font-size: 1rem;
+    flex-shrink: 0;
+}
+
+/* Social */
+.social {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.socialBtn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 16px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    color: rgba(255, 255, 255, 0.75) !important;
+    font-size: 0.875rem;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.socialBtn:hover {
+    background: rgba(201, 168, 76, 0.15);
+    border-color: rgba(201, 168, 76, 0.3);
+    color: #C9A84C !important;
+    transform: translateX(0) !important;
+}
+
+.note {
+    font-size: 0.78rem;
+    color: rgba(255, 255, 255, 0.4);
+    line-height: 1.5;
+}
+
+/* Bottom bar */
+.bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+    padding: 20px 0;
+}
+
+.bottom .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.bottom p {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.35);
+}
+
+.bottomLinks {
+    display: flex;
+    gap: 20px;
+}
+
+.bottomLinks a {
+    font-size: 0.8rem;
+    color: rgba(255, 255, 255, 0.35);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.bottomLinks a:hover {
+    color: #C9A84C;
+}
+
+/* Credit line */
+.creditLine {
+    text-align: center;
+    padding: 14px 0 4px;
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    margin-top: 8px;
+}
+
+.creditLine p {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.3);
+    letter-spacing: 0.5px;
+}
+
+.creditLine a {
+    color: #C9A84C;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.creditLine a:hover {
+    color: #e8cc6a;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px;
+    }
+}
+
+@media (max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+
+    .topBar .container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .bottom .container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+}

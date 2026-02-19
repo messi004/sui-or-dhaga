@@ -1,0 +1,84 @@
+.page {
+    padding: 0;
+}
+
+.header {
+    margin-bottom: 28px;
+}
+
+.header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    color: #2C0A0A;
+    margin-bottom: 4px;
+}
+
+.header p {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.loading {
+    text-align: center;
+    padding: 60px 0;
+    color: #888;
+}
+
+.card {
+    background: white;
+    border-radius: 12px;
+    padding: 32px;
+    border: 1px solid #eee;
+}
+
+.sectionTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.1rem;
+    color: #2C0A0A;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.formGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.hint {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.75rem;
+    color: #aaa;
+}
+
+.actions {
+    margin-top: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+}
+
+.savedMsg {
+    color: #27ae60;
+    font-size: 0.9rem;
+    font-weight: 500;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 768px) {
+    .formGrid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}
